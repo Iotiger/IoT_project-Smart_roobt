@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  # MQTT Broker
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: smart-robot-mqtt
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mqtt/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_logs:/mosquitto/log
+    restart: unless-stopped
+    networks:
+      - robot-network
+
+  # Web Dashboard (Development)
+  web-dashboard:
+    build:
+      context: ./web-dashboard
+      dockerfile: Dockerfile
+    container_name: smart-robot-dashboard
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+      - REACT_APP_WS_URL=http://localhost:5000
+    volumes:
+      - ./web-dashboard:/app
+      - /app/node_modules
+    restart: unless-stopped
+    networks:
+      - robot-network
+    depends_on:
+      - mosquitto
+
+  # MQTT Explorer (Optional - for debugging)
+  mqtt-explorer:
+    image: smeagolworms4/mqtt-explorer
+    container_name: smart-robot-mqtt-explorer
+    ports:
+      - "4000:4000"
+    environment:
+      - MQTT_EXPLORER_SERVER=mosquitto:1883
+    restart: unless-stopped
+    networks:
+      - robot-network
+    depends_on:
+      - mosquitto
+
+volumes:
+  mosquitto_data:
+  mosquitto_logs:
+
+networks:
+  robot-network:
+    driver: bridge

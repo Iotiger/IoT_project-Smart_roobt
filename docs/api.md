@@ -252,3 +252,4 @@ curl -X POST http://raspberry-pi-ip:5000/api/media/upload \
 ```bash
 curl http://raspberry-pi-ip:5000/api/status
 ```
+

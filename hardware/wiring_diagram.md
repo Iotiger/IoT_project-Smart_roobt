@@ -266,3 +266,4 @@ ESP32 GND ─────► LED Strip GND
 - **Battery**: Replace when capacity drops below 80%
 - **Sensors**: Replace if readings become unreliable
 - **LEDs**: Replace individual LEDs as needed
+

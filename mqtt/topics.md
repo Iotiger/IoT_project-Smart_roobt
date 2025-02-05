@@ -226,3 +226,4 @@ All topics follow the pattern: `robot/{component}/{action}`
 3. **Encryption**: Use TLS/SSL for secure connections
 4. **Validation**: Validate all message payloads
 5. **Rate Limiting**: Implement rate limiting for command topics
+

@@ -120,3 +120,4 @@ class CameraStream:
             'is_opened': self.cap.isOpened(),
             'running': self.running
         }
+

@@ -168,3 +168,4 @@ class VoiceRecognition:
         except Exception as e:
             logger.error(f"Microphone test failed: {e}")
             return False
+

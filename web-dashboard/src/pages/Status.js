@@ -377,3 +377,4 @@ function Status({ robotStatus }) {
 }
 
 export default Status;
+

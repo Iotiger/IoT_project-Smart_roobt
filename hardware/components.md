@@ -269,3 +269,4 @@
 - **Ventilation**: For soldering fumes
 - **Proper lighting**: For detailed work
 - **Organized workspace**: Prevent accidents
+

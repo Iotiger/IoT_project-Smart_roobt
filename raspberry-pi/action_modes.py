@@ -226,3 +226,4 @@ class ActionModeManager:
     def get_current_mode(self) -> str:
         """Get current action mode"""
         return self.current_mode
+

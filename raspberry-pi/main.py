@@ -268,3 +268,4 @@ class SmartRobotController:
 if __name__ == '__main__':
     robot = SmartRobotController()
     robot.run(debug=True)
+

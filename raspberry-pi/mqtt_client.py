@@ -191,3 +191,4 @@ class MQTTClient:
     def is_connected(self) -> bool:
         """Check if MQTT client is connected"""
         return self.connected
+

@@ -178,3 +178,4 @@ echo "🔧 To configure the robot, edit:"
 echo "   config/robot_config.json"
 echo ""
 echo "Happy building! 🤖"
+

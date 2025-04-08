@@ -267,3 +267,4 @@ ESP32 GND ─────► LED Strip GND
 - **Sensors**: Replace if readings become unreliable
 - **LEDs**: Replace individual LEDs as needed
 
+

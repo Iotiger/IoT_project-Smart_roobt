@@ -227,3 +227,4 @@ All topics follow the pattern: `robot/{component}/{action}`
 4. **Validation**: Validate all message payloads
 5. **Rate Limiting**: Implement rate limiting for command topics
 
+

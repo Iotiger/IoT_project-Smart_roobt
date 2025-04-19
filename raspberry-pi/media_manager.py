@@ -246,3 +246,4 @@ class MediaManager:
             'total_files': sum(file_counts.values())
         }
 
+

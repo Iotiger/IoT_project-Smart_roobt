@@ -169,3 +169,4 @@ class VoiceRecognition:
             logger.error(f"Microphone test failed: {e}")
             return False
 
+

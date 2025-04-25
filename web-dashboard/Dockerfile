@@ -26,3 +26,4 @@ EXPOSE 3000
 # Start the application
 CMD ["serve", "-s", "build", "-l", "3000"]
 
+

@@ -262,3 +262,4 @@ function Header({ onMenuClick, robotStatus, notifications, onRemoveNotification 
 
 export default Header;
 
+

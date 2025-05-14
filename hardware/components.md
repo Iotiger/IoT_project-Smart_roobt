@@ -270,3 +270,4 @@
 - **Proper lighting**: For detailed work
 - **Organized workspace**: Prevent accidents
 
+

@@ -227,3 +227,4 @@ class ActionModeManager:
         """Get current action mode"""
         return self.current_mode
 
+

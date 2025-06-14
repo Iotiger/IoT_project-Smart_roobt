@@ -268,3 +268,4 @@ ESP32 GND ─────► LED Strip GND
 - **LEDs**: Replace individual LEDs as needed
 
 
+

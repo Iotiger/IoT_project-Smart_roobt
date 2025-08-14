@@ -181,3 +181,4 @@ def create_app(mqtt_client, action_manager, media_manager, camera):
     return app, socketio
 
 
+

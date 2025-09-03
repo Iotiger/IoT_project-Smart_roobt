@@ -269,3 +269,4 @@ ESP32 GND ─────► LED Strip GND
 
 
 
+
